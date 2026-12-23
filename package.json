@@ -1,0 +1,26 @@
+{
+  "name": "refund-watch",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build --base=./ --outDir docs",
+    "test": "node --test test.mjs"
+  },
+  "keywords": [],
+  "author": "Snigdha Deb",
+  "type": "module",
+  "dependencies": {
+    "idb": "^8.0.4",
+    "lucide-react": "^0.468.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "private": true
+}
